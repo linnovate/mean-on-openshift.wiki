@@ -12,8 +12,10 @@ So unless it occurs to them to look in `node_modules`, know basically what they'
 This makes a fundamental feature unnecessarily difficult to use and will turn many users off to the entire experience. I believe most users that have little to no experience with one or more of these technologies will hit a brick wall very quickly and dismiss mean.io if this is their first experience. So, what I would propose would be to put forth some real effort to make sure `linnovate/mean-on-openshift` is close to as easy to use as `linnovate/mean` by taking the following simple steps:
 
 1. Add more documentation to ensure that people follow the simplest steps possible to get their application running and administrative user access.A default administrative user if possible/necessary on postinstall.
-* Removes any economic barriers. More developers using mean.io, because it is free.
+> Removes any economic barriers. More developers using mean.io, because it is free.
+
 2. Comprise a list of the most important packages for mean.io to showcase to a new user as features of the stack and include them by default with mean-on-openshift.
-* Makes developer experiences with mean.io pleasant and successful.
+> Makes developer experiences with mean.io pleasant and successful.
+
 3. Devise some way for OpenShift projects to be listed by default at git.mean.io or on the linnovate site.
-*Reinforce the community by increasing its size, number of projects, and visibility while also increasing the volume and speed of open source contributions.
+> Reinforce the community by increasing its size, number of projects, and visibility while also increasing the volume and speed of open source contributions.
